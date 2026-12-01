@@ -76,6 +76,8 @@ const PRODUCTORES: ProductorAuditoria[] = [
         codigos: [
             { aseguradoraId: "mercantil-andina", codigo: "86585" },
             { aseguradoraId: "rio-uruguay", codigo: "6733" },
+            { aseguradoraId: "rio-uruguay", codigo: "4568" },
+            { aseguradoraId: "rio-uruguay", codigo: "15547" },
             { aseguradoraId: "federacion-patronal", codigo: "26107" },
             { aseguradoraId: "rivadavia", codigo: "16715" }
         ]

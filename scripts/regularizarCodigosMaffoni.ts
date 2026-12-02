@@ -654,9 +654,7 @@ async function main(): Promise<void> {
 
 main().catch(error => {
 
-    console.error(
-        "Error durante la regularización de Maffoni:",
-        error
+    console.error("Error durante la regularización de Maffoni:",    error
     );
 
     process.exitCode = 1;

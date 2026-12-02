@@ -936,27 +936,22 @@ async function main(): Promise<void> {
     console.log("AUDITORÍA DE CARTERA MAFFONI");
     console.log("MODO SOLO LECTURA");
     console.log("========================================");
-
     console.log(`Fecha desde RUS: ${FECHA_DESDE}`);
     console.log(`Fecha hasta RUS: ${FECHA_HASTA}`);
 
-    console.log(
-        "Mercantil: consulta directa de pólizas vigentes."
-    );
+    console.log("Mercantil: consulta directa de pólizas vigentes.");
 
     const resultados: ResultadoAuditoria[] = [];
 
     for (const referencia of CODIGOS_AUDITADOS) {
 
         const resultado = await consultarCodigo(referencia);
-
         resultados.push(resultado);
     }
 
     for (const resultado of resultados) {
 
         mostrarTitularidad(resultado);
-
         mostrarEstados(resultado);
     }
 
@@ -966,19 +961,14 @@ async function main(): Promise<void> {
 
     mostrarResumen(resultados);
 
-    console.log(
-        `\nDuración total: ${formatearDuracion(Date.now() - inicio)}`
-    );
+    console.log(`\nDuración total: ${formatearDuracion(Date.now() - inicio)}`);
 
-    console.log(
-        "No se realizaron escrituras en Firestore."
-    );
+    console.log("No se realizaron escrituras en Firestore.");
 }
 
 main().catch(error => {
 
     console.error("\nERROR GENERAL DE LA AUDITORÍA:");
-
     console.error(obtenerMensajeError(error));
 
     process.exitCode = 1;
